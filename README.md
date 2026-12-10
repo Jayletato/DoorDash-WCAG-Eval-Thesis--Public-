@@ -18,9 +18,9 @@ The evaluation isolated samples (pages and views) from the ordering process. The
     
 
 ## File Structure
-report/
-  public-website-of-doordash-inc-evaluation.json              JSON export from the W3 WCAG Report Tool.
-  public-website-of-doordash-inc-evaluation.html              HTML export from the Report Tool.
+report/  
+&emsp;public-website-of-doordash-inc-evaluation.json              JSON export from the W3 WCAG Report Tool.  
+&emsp;public-website-of-doordash-inc-evaluation.html              HTML export from the Report Tool.  
 
 Note: Some files will be included later after consulting my advisor, most notably the actual thesis report.
 
